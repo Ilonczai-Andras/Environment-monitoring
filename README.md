@@ -92,7 +92,7 @@ A részletes leírások és a bemutató diák a [`doc/`](doc/) mappában találh
 ## Fejlesztők
 
 <!-- Írd át a neveket és a GitHub felhasználóneveket a saját adataitokra! -->
-- **Bánhidi Dominik**    – [@github-felhasznalonev1]
+- **Bánhidi Dominik**    – 
 - **Ilonczai András**    – 
-- **Nagy Kristóf Antal** – [@github-felhasznalonev3](https://github.com/Kristof1273)
-- **Soczó Levente**      – [@github-felhasznalonev4]
+- **Nagy Kristóf Antal** – [Kristof1273](https://github.com/Kristof1273)
+- **Soczó Levente**      – 
