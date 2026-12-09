@@ -1,0 +1,38 @@
+# STM32CubeIDE build output directories
+Debug/
+Release/
+build/
+
+# Compiled binaries and build artifacts
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+*.a
+*.out
+*.obj
+*.lst
+objects.list
+*.mk
+
+# STM32CubeIDE / Eclipse workspace and user-specific files
+.metadata/
+.settings/
+*.launch
+.mxproject
+*.bak
+*.tmp
+*.log
+*.swp
+*~
+RemoteSystemsTempFiles/
+
+# OS generated files
+.DS_Store
+Thumbs.db
